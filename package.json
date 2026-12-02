@@ -8,7 +8,7 @@
     "package": "queek theme package"
   },
   "devDependencies": {
-    "@usequeek/cli": "^0.18.0"
+    "@usequeek/cli": "^0.19.0"
   },
   "license": "SEE LICENSE IN LICENSE.md",
   "repository": {
